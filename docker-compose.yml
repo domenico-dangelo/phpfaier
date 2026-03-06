@@ -1,0 +1,7 @@
+services:
+  rust-php:
+    build: .
+    volumes:
+      - ./:/var/www
+    stdin_open: true
+    tty: true

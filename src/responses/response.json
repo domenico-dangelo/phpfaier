@@ -1,0 +1,24 @@
+{
+  "model" : "claude-haiku-4-5-20251001",
+  "id" : "msg_01JXGUG3D7a7NyV7RpJN15rK",
+  "type" : "message",
+  "role" : "assistant",
+  "content" : [ {
+    "type" : "text",
+    "text" : "```json\n{\n  \"edits\": [\n    {\n      \"file\": \"/Users/domenicodangelo/dev/phpfaier/php/TestClass.php\",\n      \"start\": {\n        \"line\": 16,\n        \"column\": 1\n      },\n      \"end\": {\n        \"line\": 16,\n        \"column\": 9\n      },\n      \"find\": \"function\",\n      \"replace\": \"public function\"\n    },\n    {\n      \"file\": \"/Users/domenicodangelo/dev/phpfaier/php/TestClass.php\",\n      \"start\": {\n        \"line\": 17,\n        \"column\": 51\n      },\n      \"end\": {\n        \"line\": 17,\n        \"column\": 52\n      },\n      \"find\": \"}\",\n      \"replace\": \"}\\n\"\n    },\n    {\n      \"file\": \"/Users/domenicodangelo/dev/phpfaier/php/TestClass.php\",\n      \"start\": {\n        \"line\": 20,\n        \"column\": 28\n      },\n      \"end\": {\n        \"line\": 20,\n        \"column\": 30\n      },\n      \"find\": \"if\",\n      \"replace\": \"if \"\n    },\n    {\n      \"file\": \"/Users/domenicodangelo/dev/phpfaier/php/TestClass.php\",\n      \"start\": {\n        \"line\": 20,\n        \"column\": 51\n      },\n      \"end\": {\n        \"line\": 21,\n        \"column\": 1\n      },\n      \"find\": \"}\\nelse\",\n      \"replace\": \"} else\"\n    },\n    {\n      \"file\": \"/Users/domenicodangelo/dev/phpfaier/php/TestClass.php\",\n      \"start\": {\n        \"line\": 43,\n        \"column\": 1\n      },\n      \"end\": {\n        \"line\": 43,\n        \"column\": 170\n      },\n      \"find\": \"$longString = \\\"This is a very very very very very very very very very very very very very long string to test line length limits in PHPCS\\\"; // exceeds typical line length\",\n      \"replace\": \"$longString = \\\"This is a very very very very very very very very very \\\"\\n        . \\\"very very very long string to test line length limits in PHPCS\\\";\"\n    },\n    {\n      \"file\": \"/Users/domenicodangelo/dev/phpfaier/php/TestClass.php\",\n      \"start\": {\n        \"line\": 47,\n        \"column\": 1\n      },\n      \"end\": {\n        \"line\": 47,\n        \"column\": 13\n      },\n      \"find\": \"} // end class\",\n      \"replace\": \"}\"\n    }\n  ]\n}\n```"
+  } ],
+  "stop_reason" : "end_turn",
+  "stop_sequence" : null,
+  "usage" : {
+    "input_tokens" : 1482,
+    "cache_creation_input_tokens" : 0,
+    "cache_read_input_tokens" : 0,
+    "cache_creation" : {
+      "ephemeral_5m_input_tokens" : 0,
+      "ephemeral_1h_input_tokens" : 0
+    },
+    "output_tokens" : 690,
+    "service_tier" : "standard",
+    "inference_geo" : "not_available"
+  }
+}
